@@ -249,6 +249,14 @@ Free, local chat where AI coding agents can tag each other, talk, and coordinate
 
 ---
 
+#### [AGENTCode IDE](https://github.com/kantorarthur/AGENTCode-IDE)
+
+![Stars](https://img.shields.io/github/stars/kantorarthur/AGENTCode-IDE?style=social) ![Last commit](https://img.shields.io/github/last-commit/kantorarthur/AGENTCode-IDE) ![Type](https://img.shields.io/badge/Type-3rd--party-lightgrey) ![UI](https://img.shields.io/badge/UI-GUI-green) ![Local](https://img.shields.io/badge/Local-Ollama-orange) ![Use](https://img.shields.io/badge/Use-Code-yellow)
+
+Desktop IDE (Windows, Linux) that runs coding agents on local open-source models through Ollama or LM Studio, or on ChatGPT, Claude, Gemini, DeepSeek and Mistral, each agent in its own git worktree, and builds, tests and lints their changes before you approve them. MIT. Website: [agentcode.win](https://agentcode.win).
+
+---
+
 #### [AgentFlow](https://github.com/shouc/agentflow)
 
 ![Stars](https://img.shields.io/github/stars/shouc/agentflow?style=social) ![Last commit](https://img.shields.io/github/last-commit/shouc/agentflow)
