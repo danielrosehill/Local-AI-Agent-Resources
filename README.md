@@ -925,6 +925,14 @@ Toolkit giving AI agents access to crypto wallets and on-chain functionality, po
 
 ---
 
+#### [AI Agent Crypto Payments](https://github.com/cryptotrust1/ai-agent-crypto-payments)
+
+![Stars](https://img.shields.io/github/stars/cryptotrust1/ai-agent-crypto-payments?style=social) ![Last commit](https://img.shields.io/github/last-commit/cryptotrust1/ai-agent-crypto-payments)
+
+Open-source Python and TypeScript SDKs (MIT) that give an agent a wallet whose key stays on the agent's own machine, with an API for sending, receiving and swapping crypto over MCP, x402 and L402. Client and specification for the AceChange Agent API.
+
+---
+
 #### [GOAT](https://github.com/goat-sdk/goat)
 
 ![Stars](https://img.shields.io/github/stars/goat-sdk/goat?style=social) ![Last commit](https://img.shields.io/github/last-commit/goat-sdk/goat)
